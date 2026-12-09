@@ -70,7 +70,7 @@
 <div align="center">
 <sub>
 
-📄 <a href="resume.pdf">PDF 简历</a> &nbsp;·&nbsp; 📝 <a href="resume.docx">Word 版</a> &nbsp;·&nbsp; 🌐 <a href="https://zyfififi.github.io/resume/">在线版</a>
+📄 <a href="resume.pdf">PDF 简历</a> &nbsp;·&nbsp; 📝 <a href="resume.docx">Word 版</a> &nbsp;·&nbsp; 🌐 <a href="https://zyfififi.github.io/zyf-resume/">在线版</a>
 
 </sub>
 </div>
