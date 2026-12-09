@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>翟一菲 · 个人简历 | 大模型应用开发 / RAG 与知识库工程</title>
+<meta name="description" content="翟一菲的个人简历 — 河南工业大学数据科学与大数据技术，方向：大模型应用开发、RAG 与知识库工程。">
+<style>
+  :root {
+    --blue: #2B5797;
+    --navy: #1F3F73;
+    --ink: #1b1b1b;
+    --muted: #555;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { -webkit-text-size-adjust: 100%; }
+
+  body {
+    font-family: "Microsoft YaHei", "PingFang SC", "Hiragino Sans GB", "Source Han Sans SC", sans-serif;
+    background: #eef0f3;
+    color: var(--ink);
+    line-height: 1.72;
+    font-size: 14px;
+    padding: 28px 16px 48px;
+  }
+
+  .page {
+    width: 100%;
+    max-width: 880px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 40px 46px 44px;
+    border-radius: 6px;
+    box-shadow: 0 2px 18px rgba(0,0,0,.08);
+  }
+
+  /* ---------- 头部 ---------- */
+  .head {
+    display: flex;
+    align-items: flex-start;
+    gap: 28px;
+    padding-bottom: 16px;
+    border-bottom: 2px solid var(--blue);
+  }
+
+  .head-main { flex: 1 1 auto; min-width: 0; }
+
+  .name {
+    font-size: 34px;
+    font-weight: 700;
+    color: var(--navy);
+    letter-spacing: 4px;
+    line-height: 1.2;
+  }
+
+  .target {
+    margin-top: 8px;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--blue);
+  }
+
+  .target small {
+    font-weight: 400;
+    color: var(--muted);
+    font-size: 13px;
+    margin-left: 6px;
+  }
+
+  .meta {
+    margin-top: 6px;
+    font-size: 13px;
+    color: #333;
+  }
+
+  .meta span { white-space: nowrap; }
+  .meta .sep { color: #bbb; margin: 0 6px; }
+
+  .head-photo {
+    flex: 0 0 auto;
+    width: 96px;
+    height: 128px;
+    object-fit: cover;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+  }
+
+  /* ---------- 分节 ---------- */
+  section { margin-top: 22px; }
+
+  h2 {
+    font-size: 15px;
+    font-weight: 700;
+    color: #fff;
+    background: var(--blue);
+    letter-spacing: 2px;
+    padding: 4px 12px;
+    border-radius: 2px;
+  }
+
+  /* ---------- 条目 ---------- */
+  .entry { margin-top: 12px; }
+
+  .entry-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;
+    flex-wrap: wrap;
+    font-size: 14.5px;
+    font-weight: 700;
+  }
+
+  .entry-head .title { color: #000; }
+  .entry-head .where { color: #333; font-size: 13px; font-weight: 700; }
+
+  .edu {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;
+    flex-wrap: wrap;
+    font-size: 14.5px;
+    font-weight: 700;
+    margin-top: 10px;
+  }
+
+  ul { list-style: none; }
+
+  li {
+    position: relative;
+    padding-left: 14px;
+    text-align: justify;
+    margin-top: 3px;
+  }
+
+  li::before {
+    content: "·";
+    position: absolute;
+    left: 2px;
+    top: 0;
+    font-weight: 700;
+    color: var(--blue);
+  }
+
+  li b { font-weight: 700; }
+
+  /* ---------- 技能表 ---------- */
+  table.skill {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 8px;
+    font-size: 13.5px;
+  }
+
+  table.skill th,
+  table.skill td {
+    border: 1px solid #dfe3e9;
+    padding: 6px 10px;
+    vertical-align: top;
+    text-align: left;
+  }
+
+  table.skill th {
+    background: #f2f5f9;
+    color: var(--navy);
+    white-space: nowrap;
+    font-weight: 700;
+  }
+
+  table.skill td { text-align: justify; }
+
+  /* ---------- 底部 ---------- */
+  .foot {
+    margin-top: 30px;
+    padding-top: 14px;
+    border-top: 1px solid #e3e6ea;
+    font-size: 12.5px;
+    color: var(--muted);
+    text-align: center;
+  }
+
+  .foot a { color: var(--blue); text-decoration: none; }
+  .foot a:hover { text-decoration: underline; }
+
+  /* ---------- 悬浮下载 ---------- */
+  .fab {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    background: var(--blue);
+    color: #fff;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 10px 16px;
+    border-radius: 999px;
+    text-decoration: none;
+    box-shadow: 0 4px 14px rgba(43,87,151,.35);
+  }
+
+  .fab:hover { background: var(--navy); }
+
+  /* ---------- 打印 / 窄屏 ---------- */
+  @media print {
+    @page { size: A4; margin: 12mm 14mm; }
+    body { background: #fff; padding: 0; font-size: 10.5px; }
+    .page { box-shadow: none; border-radius: 0; padding: 0; max-width: none; }
+    .fab { display: none; }
+    section { margin-top: 12px; }
+    h2 { font-size: 12px; padding: 2px 10px; }
+  }
+
+  @media (max-width: 620px) {
+    body { padding: 12px 8px 40px; }
+    .page { padding: 22px 18px 26px; }
+    .name { font-size: 26px; }
+    .head { gap: 14px; }
+    .head-photo { width: 70px; height: 93px; }
+    .entry-head, .edu { flex-direction: column; gap: 0; }
+    table.skill, table.skill thead { display: block; }
+    table.skill tr { display: block; border: 1px solid #dfe3e9; margin-bottom: 6px; }
+    table.skill th, table.skill td { display: block; border: none; }
+    table.skill th { background: #f2f5f9; border-bottom: 1px solid #dfe3e9; }
+  }
+</style>
+</head>
+<body>
+
+<main class="page">
+
+  <header class="head">
+    <div class="head-main">
+      <div class="name">翟一菲</div>
+      <div class="target">求职意向：大模型应用开发 / RAG 与知识库工程 实习生<small>2027 年 1 月起可到岗</small></div>
+      <div class="meta">
+        <span>2004.12</span><span class="sep">·</span>
+        <span>河南省濮阳市</span><span class="sep">·</span>
+        <span>汉族</span><span class="sep">·</span>
+        <span>共青团员</span><span class="sep">·</span>
+        <span>13683937528</span><span class="sep">·</span>
+        <span>zyf13683937528@gmail.com</span>
+      </div>
+    </div>
+    <img class="head-photo" src="assets/photo.jpg" alt="翟一菲证件照">
+  </header>
+
+  <!-- 教育背景 -->
+  <section>
+    <h2>教育背景</h2>
+    <div class="edu">
+      <span>2024.09 – 2028.06</span>
+      <span>河南工业大学（本科一批）</span>
+      <span>数据科学与大数据技术</span>
+    </div>
+    <ul>
+      <li><b>主修课程：</b>Python 程序设计（97）、大数据采集与预处理（93）、数据结构（92）、数据仓库、数据挖掘、大数据技术原理与应用、Spark 编程基础、数据库系统原理、机器学习、云计算与虚拟化技术、NoSQL 数据库、数据可视化</li>
+      <li><b>英语能力：</b>大学英语四级（CET-4）通过，能阅读英文技术文档与论文</li>
+    </ul>
+  </section>
+
+  <!-- 专业技能 -->
+  <section>
+    <h2>专业技能</h2>
+    <table class="skill">
+      <tr>
+        <th>编程语言</th>
+        <td>熟练 Python，熟悉 Java、Scala 与 SQL，能独立完成数据分析、脚本开发与后端接口实现</td>
+      </tr>
+      <tr>
+        <th>大模型与 RAG</th>
+        <td>熟悉 ChatGPT、Claude、DeepSeek 等主流模型的 API 调用与提示词工程，熟练使用 Dify 搭建工作流与智能体，了解 LangChain、LangGraph 的编排方式；掌握 RAG 全链路（文档解析、切分、Embedding、向量检索、重排）与向量库、图数据库选型</td>
+      </tr>
+      <tr>
+        <th>AI 工程化与部署</th>
+        <td>熟悉 Docker、Docker Compose 部署与 WSL2 环境排障；有 FastAPI、Vue3 前后端接口联调经验；能做性能基线采集、指标埋点与 Grafana 监控看板</td>
+      </tr>
+      <tr>
+        <th>大数据</th>
+        <td>掌握 Hadoop 集群部署（含 HA 高可用）与 MapReduce 编程、Spark 基础；熟练 MySQL 数据清洗与仓库建模；熟悉 Flume、DataX 数据采集与同步、FineBI 与 ECharts 可视化</td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- 项目经历 -->
+  <section>
+    <h2>项目经历</h2>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span class="title">《职引未来》岗位能力图谱演化分析平台</span>
+        <span class="where">团队 5 人 · 协同开发　2026.08 – 2026.10</span>
+      </div>
+      <ul>
+        <li><b>项目功能：</b>面向大学生职业规划的一站式智能体平台，覆盖新岗位发现、岗位与技能演化分析、岗位全景图谱（2D/3D）、简历解析、人岗匹配、学习路径规划、AI 面试与学习资源推荐，共 10 余个功能模块</li>
+        <li><b>数据与技术：</b>整合 25,000 条招聘数据，经清洗与技能聚类沉淀 39 类新兴岗位、328 个技能词条与 7.9 万条岗位—技能关联；Vue3 + FastAPI + LangGraph 构建智能体链路，PostgreSQL / MySQL 承载业务数据，Milvus 与 Neo4j 支撑向量检索与图谱查询，Docker Compose 上线 zhiyin.asia</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span class="title">RAGFlow 多模态知识库性能优化与迭代</span>
+        <span class="where">科大讯飞 · AI 算法开发实习　2026.07</span>
+      </div>
+      <ul>
+        <li><b>项目功能：</b>基于 RAGFlow v0.26.4 搭建多模态知识库问答系统，支持 PDF、图片、表格等多格式文档解析、图像理解、知识图谱构建与检索增强问答；Docker Compose 编排 Elasticsearch、MySQL、Redis、MinIO，接入通义千问的 LLM、VLM 与 Embedding 模型</li>
+        <li><b>技术实现：</b>修复 Go/Python 双后端模型注册的三类缺陷（model_type 类型混用、embd_id 格式错配、tenant_model 记录缺失），恢复解析与检索链路；完成性能基线采集与瓶颈定位，落地图片前置过滤、任务分级调度、三级 Redis 缓存、意图感知检索剪枝 4 个模块，以 monkey patch 运行时注入、不改容器源码；补充线程池限流与 Grafana 监控</li>
+        <li><b>成果：</b>问答平均延迟 2.23s → 1.78s（-20.2%），长查询延迟 3.44s → 1.86s（-45.9%）；装饰图 VLM 调用 7 次 → 0 次，VLM 总调用量降 35%，容器内存占用降约 20%</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span class="title">数聚商超：超市销售数据全链路分析与 BI 大屏</span>
+        <span class="where">独立完成 · 课程设计　2026.06 – 2026.07</span>
+      </div>
+      <ul>
+        <li><b>项目功能：</b>以 42,817 条超市销售明细为数据源，打通「上传 → Flume 实时采集 → Spark 清洗聚合 → DataX 同步 → SpringBoot 接口 → Vue3 大屏」全链路，产出 7 大业务维度、10 套统计结果与 7 个页面的 3D BI 大屏</li>
+        <li><b>技术实现：</b>搭建 3 节点 Hadoop 3.1.3 HA 集群（ZooKeeper + JournalNode + 双 NameNode）；Spark 3.4.2 on YARN 用 Scala 完成字段映射、脏数据过滤（42,817 → 42,726 条，有效率 99.79%）与七维度聚合；DataX 落库 MySQL 10 张表；SpringBoot + JPA 提供 7 组 RESTful 接口；Vue3 + ECharts / ECharts-GL 实现 3D 柱状、双轴趋势与月份筛选</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 竞赛与荣誉 -->
+  <section>
+    <h2>竞赛与荣誉</h2>
+    <ul>
+      <li>国家励志奖学金（2026）· 校级奖学金（2025）</li>
+      <li>“高教社杯”全国大学生数学建模竞赛 <b>省级二等奖</b>（队内编程手）· 全国大学生数学竞赛（非数学类）省级一等奖</li>
+      <li>“正大杯”全国大学生市场调查与分析大赛省级三等奖（队内建模手）· 蓝桥杯全国软件和信息技术专业人才大赛 全国优秀奖</li>
+    </ul>
+  </section>
+
+  <!-- 自我评价 -->
+  <section>
+    <h2>自我评价</h2>
+    <ul>
+      <li>数据与算法两条线都跑通过完整链路——Hadoop / Spark 离线数仓从采集做到可视化，多模态知识库的 RAG 链路改造与性能优化也能独立完成部署、排障与调优；数学建模打到国赛省级二等奖，做事以交付结果收尾</li>
+    </ul>
+  </section>
+
+  <div class="foot">
+    <a href="resume.pdf">PDF 简历</a> · <a href="resume.docx">Word 版</a> · <a href="https://github.com/zyfififi/resume">GitHub 仓库</a>
+  </div>
+
+</main>
+
+<a class="fab" href="resume.pdf">下载 PDF</a>
+
+</body>
+</html>
